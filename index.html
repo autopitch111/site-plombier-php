@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JHP Plombier — Plomberie & Chauffage</title>
+  <meta name="description" content="JHP Plombier — Expert en plomberie, chauffage et sanitaire. Intervention rapide 7j/7. Appelez le 06 31 45 52 03." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=12" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="nav-container">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" fill="#0ea5e9"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-brand">JHP</span>
+          <span class="logo-sub">Plombier</span>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pourquoi">Pourquoi nous</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:0631455203" class="btn-call">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+        06 31 45 52 03
+      </a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#accueil" onclick="closeMobile()">Accueil</a></li>
+        <li><a href="#services" onclick="closeMobile()">Services</a></li>
+        <li><a href="#pourquoi" onclick="closeMobile()">Pourquoi nous</a></li>
+        <li><a href="#realisations" onclick="closeMobile()">Réalisations</a></li>
+        <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+        <li><a href="tel:0631455203" class="btn-call-mobile">📞 06 31 45 52 03</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="accueil" class="hero">
+    <!-- Photo de fond fondue -->
+    <div class="hero-photo-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponible 7j/7 — Urgences 24h/24
+      </div>
+      <h1 class="hero-title">
+        Votre Expert<br />
+        <span class="highlight">Plomberie</span> &amp;<br />
+        Chauffage
+      </h1>
+      <p class="hero-desc">
+        Intervention rapide, travail soigné et tarifs transparents.
+        JHP Plombier prend en charge tous vos travaux de plomberie,
+        de la fuite d'eau à l'installation complète.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:0631455203" class="btn-primary">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+          Appeler maintenant
+        </a>
+        <a href="#services" class="btn-secondary">Nos services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Ans d'expérience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Clients satisfaits</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">24h</span><span class="stat-label">Urgences</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card card-main">
+        <div class="card-icon-wrap"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#0ea5e9" opacity="0.1"/><path d="M24 12c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12S30.627 12 24 12zm0 20c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm1-13h-2v6l5.25 3.15.75-1.23-4-2.37V19z" fill="#0ea5e9"/></svg></div>
+        <div><p class="card-title">Intervention rapide</p><p class="card-body">En moins de 2h</p></div>
+      </div>
+      <div class="hero-card card-secondary">
+        <div class="card-icon-wrap"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#22c55e" opacity="0.1"/><path d="M20 24l4 4 8-8" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="11" stroke="#22c55e" stroke-width="2"/></svg></div>
+        <div><p class="card-title">Travail garanti</p><p class="card-body">Satisfaction assurée</p></div>
+      </div>
+      <div class="hero-card card-tertiary">
+        <div class="card-icon-wrap"><svg width="42" height="42" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#f59e0b" opacity="0.1"/><path d="M24 14l2.5 7.5H34l-6 4.5 2.5 7.5-6.5-4.5L17.5 34l2.5-7.5-6-4.5h7.5z" fill="#f59e0b" opacity="0.8"/></svg></div>
+        <div><p class="card-title">Devis gratuit</p><p class="card-body">Sans engagement</p></div>
+      </div>
+      <div class="pipes-deco">
+        <div class="pipe pipe-h"></div>
+        <div class="pipe pipe-v"></div>
+        <div class="pipe-joint"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDEAU URGENCE -->
+  <div class="urgence-banner">
+    <div class="urgence-inner">
+      <div class="urgence-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <p><strong>Urgence plomberie ?</strong> Fuite d'eau, dégât des eaux, canalisation bouchée — nous intervenons dans les plus brefs délais.</p>
+      <a href="tel:0631455203" class="urgence-btn">Appel d'urgence : 06 31 45 52 03</a>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nos prestations</span>
+        <h2 class="section-title">Des services <span class="highlight">complets</span><br />pour tous vos besoins</h2>
+        <p class="section-desc">De la simple réparation à l'installation complète, nous intervenons sur tous types de travaux.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-up">
+          <div class="service-icon" style="--c:#0ea5e9"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3>Dépannage & Urgences</h3>
+          <p>Fuites d'eau, canalisations bouchées, robinetterie cassée. Intervention rapide 24h/24, 7j/7.</p>
+          <ul class="service-list"><li>Fuite d'eau</li><li>Canalisation bouchée</li><li>Robinetterie</li></ul>
+        </div>
+        <div class="service-card featured fade-up">
+          <div class="service-badge">Populaire</div>
+          <div class="service-icon" style="--c:#f59e0b"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <h3>Installation Sanitaire</h3>
+          <p>Installation complète de salles de bain, douches, baignoires, WC et tout équipement sanitaire neuf.</p>
+          <ul class="service-list"><li>Salle de bain complète</li><li>Douche à l'italienne</li><li>WC & lavabo</li></ul>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon" style="--c:#ef4444"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg></div>
+          <h3>Chauffage & Chaudière</h3>
+          <p>Installation, entretien et réparation de chaudières, radiateurs et planchers chauffants.</p>
+          <ul class="service-list"><li>Chaudière gaz / fioul</li><li>Pompe à chaleur</li><li>Radiateurs</li></ul>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon" style="--c:#22c55e"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22c5.523 0 10-4.477 10-10 0-4.478-2.943-8.268-7-9.542v4.084a6 6 0 010 10.916V21.5A9.96 9.96 0 0012 22z"/></svg></div>
+          <h3>Chauffe-eau & Ballon</h3>
+          <p>Installation et remplacement de chauffe-eau électrique, thermodynamique ou solaire.</p>
+          <ul class="service-list"><li>Chauffe-eau électrique</li><li>Thermodynamique</li><li>Entretien & détartrage</li></ul>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon" style="--c:#8b5cf6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Rénovation Plomberie</h3>
+          <p>Mise aux normes, remplacement de tuyauteries vétustes, rénovation complète du réseau d'eau.</p>
+          <ul class="service-list"><li>Mise aux normes</li><li>Remplacement tuyauteries</li><li>Réseau complet</li></ul>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon" style="--c:#06b6d4"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h3>Détection de Fuites</h3>
+          <p>Recherche de fuites sans destruction grâce à des équipements professionnels. Diagnostic précis.</p>
+          <ul class="service-list"><li>Recherche non destructive</li><li>Caméra endoscopique</li><li>Rapport d'expertise</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI NOUS -->
+  <section id="pourquoi" class="section why-section">
+    <div class="why-bg"></div>
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-text">
+          <span class="section-tag why-tag">Pourquoi nous choisir</span>
+          <h2 class="section-title" style="color:white">Un service <span class="highlight">fiable</span><br />et professionnel</h2>
+          <p class="section-desc" style="color:rgba(255,255,255,0.6);text-align:left">Chez JHP Plombier, nous mettons notre expertise et notre sérieux au service de votre satisfaction.</p>
+          <div class="why-features">
+            <div class="why-feature fade-up"><div class="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Artisan qualifié & certifié</h4><p>Formation continue et certifications à jour pour tous nos techniciens.</p></div></div>
+            <div class="why-feature fade-up"><div class="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Devis gratuit & transparent</h4><p>Prix clairs, sans mauvaise surprise avant toute intervention.</p></div></div>
+            <div class="why-feature fade-up"><div class="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Garantie sur les travaux</h4><p>Toutes nos interventions sont garanties. Votre tranquillité est notre priorité.</p></div></div>
+            <div class="why-feature fade-up"><div class="feature-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Respect de votre domicile</h4><p>Travail propre, protection des sols, remise en état après intervention.</p></div></div>
+          </div>
+        </div>
+        <div class="why-cards">
+          <div class="why-card big-num fade-up"><span class="big-number">10+</span><p>années<br/>d'expérience</p></div>
+          <div class="why-card big-num accent2 fade-up"><span class="big-number">500+</span><p>clients<br/>satisfaits</p></div>
+          <div class="why-card big-num accent3 fade-up"><span class="big-number">2h</span><p>délai moyen<br/>d'intervention</p></div>
+          <div class="why-card big-num accent4 fade-up"><span class="big-number">98%</span><p>taux de<br/>satisfaction</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSUS -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Comment ça marche</span>
+        <h2 class="section-title">Notre <span class="highlight">processus</span><br />en 4 étapes simples</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step fade-up">
+          <div class="step-number">01</div>
+          <div class="step-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg></div>
+          <h4>Vous nous appelez</h4><p>Décrivez votre problème au 06 31 45 52 03. Disponible 7j/7.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up">
+          <div class="step-number">02</div>
+          <div class="step-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <h4>Devis gratuit</h4><p>Devis clair et transparent, sans frais cachés ni surprise.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up">
+          <div class="step-number">03</div>
+          <div class="step-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <h4>Intervention</h4><p>Nos techniciens interviennent rapidement dans les règles de l'art.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step fade-up">
+          <div class="step-number">04</div>
+          <div class="step-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h4>Satisfaction garantie</h4><p>Vérification finale, nettoyage du chantier. C'est notre engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉALISATIONS -->
+  <section id="realisations" class="section realisations-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nos réalisations</span>
+        <h2 class="section-title">Des projets <span class="highlight">concrets</span><br />réalisés pour nos clients</h2>
+        <p class="section-desc">Voici quelques chantiers récents réalisés en Île-de-France par notre équipe.</p>
+      </div>
+
+      <div class="realisations-grid">
+
+        <!-- 1 — SDB complète (grande carte) -->
+        <div class="real-card fade-up" style="background-image:url('img/sdb-complete.jpg')">
+          <div class="real-card-content">
+            <span class="real-badge">Salle de bain</span>
+            <h3>Rénovation complète salle de bain</h3>
+            <p>Paris · 2024</p>
+          </div>
+        </div>
+
+        <!-- 2 — Chauffe-eau Atlantic -->
+        <div class="real-card fade-up" style="background-image:url('img/chauffe-eau.jpg')">
+          <div class="real-card-content">
+            <span class="real-badge cyan">Installation</span>
+            <h3>Installation chauffe-eau Atlantic</h3>
+            <p>Île-de-France · 2024</p>
+          </div>
+        </div>
+
+        <!-- 3 — Douche carrelage métro -->
+        <div class="real-card fade-up" style="background-image:url('img/douche-metro.jpg')">
+          <div class="real-card-content">
+            <span class="real-badge">Salle de bain</span>
+            <h3>Création douche — carrelage métro</h3>
+            <p>Île-de-France · 2024</p>
+          </div>
+        </div>
+
+        <!-- 4 — Douche design noire -->
+        <div class="real-card fade-up" style="background-image:url('img/douche-design.jpg')">
+          <div class="real-card-content">
+            <span class="real-badge purple">Salle de bain</span>
+            <h3>Douche design — robinetterie noire</h3>
+            <p>Île-de-France · 2024</p>
+          </div>
+        </div>
+
+        <!-- 5 — Baignoire effet marbre -->
+        <div class="real-card fade-up" style="background-image:url('img/baignoire-marbre.jpg')">
+          <div class="real-card-content">
+            <span class="real-badge orange">Salle de bain</span>
+            <h3>Installation baignoire — carrelage marbre</h3>
+            <p>Île-de-France · 2024</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGES — Carrousel défilant -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Avis clients</span>
+        <h2 class="section-title">Ce que disent<br />nos <span class="highlight">clients</span></h2>
+        <div class="trust-bar">
+          <div class="trust-item"><span class="trust-num">4.9/5</span><span class="trust-stars">★★★★★</span></div>
+          <div class="trust-sep"></div>
+          <div class="trust-item"><span class="trust-num">500+</span><span class="trust-label">clients satisfaits</span></div>
+          <div class="trust-sep"></div>
+          <div class="trust-item"><span class="trust-num">98%</span><span class="trust-label">recommandent</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-track-wrapper">
+      <div class="testimonials-track">
+        <!-- Lot 1 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Intervention très rapide suite à une fuite d'eau importante. Le technicien est arrivé en moins d'une heure, très professionnel. Je recommande vivement !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#0ea5e9,#38bdf8)">M</div>
+            <div><strong>Marie L.</strong><span>Paris 15e</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"JHP Plombier a rénové notre salle de bain. Résultat magnifique, délais respectés et prix correct. L'équipe est à l'écoute et très propre dans son travail."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)">P</div>
+            <div><strong>Pierre D.</strong><span>Montreuil</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Chaudière en panne un dimanche matin. Dès le lundi ils étaient là avec les pièces. Rapide, efficace et prix honnête. Super service !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#22c55e,#4ade80)">S</div>
+            <div><strong>Sophie R.</strong><span>Boulogne</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Installation d'un chauffe-eau Atlantic en une demi-journée. Très bon conseil sur le modèle, travail propre. On voit la différence sur la facture d'électricité !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">C</div>
+            <div><strong>Christophe V.</strong><span>Pantin</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Débouchage de ma canalisation en urgence. Arrivé en 1h, problème réglé en 30 minutes. Tarif transparent, pas de surprise. Bravo et merci !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#ef4444,#f87171)">L</div>
+            <div><strong>Lucie M.</strong><span>Paris 11e</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Refonte complète de notre réseau d'eau dans la maison. Travail méticuleux, raccords cuivre impeccables. Ils ont remis tout en état après le chantier."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#06b6d4,#22d3ee)">N</div>
+            <div><strong>Nathalie B.</strong><span>Créteil</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Pose d'une pompe à chaleur air/eau. Équipe sérieuse, chantier très propre. On a divisé notre facture énergie par deux. Je recommande à 100% !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)">A</div>
+            <div><strong>Alexandre G.</strong><span>Noisy-le-Grand</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Douche à l'italienne posée avec un carrelage métro magnifique. Le rendu est top, exactement ce qu'on voulait. Merci à toute l'équipe JHP !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#22c55e,#4ade80)">F</div>
+            <div><strong>Fatima K.</strong><span>Vincennes</span></div>
+          </div>
+        </div>
+        <!-- Lot 2 — Duplicata pour boucle infinie -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Intervention très rapide suite à une fuite d'eau importante. Le technicien est arrivé en moins d'une heure, très professionnel. Je recommande vivement !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#0ea5e9,#38bdf8)">M</div>
+            <div><strong>Marie L.</strong><span>Paris 15e</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"JHP Plombier a rénové notre salle de bain. Résultat magnifique, délais respectés et prix correct. L'équipe est à l'écoute et très propre dans son travail."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)">P</div>
+            <div><strong>Pierre D.</strong><span>Montreuil</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Chaudière en panne un dimanche matin. Dès le lundi ils étaient là avec les pièces. Rapide, efficace et prix honnête. Super service !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#22c55e,#4ade80)">S</div>
+            <div><strong>Sophie R.</strong><span>Boulogne</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Installation d'un chauffe-eau Atlantic en une demi-journée. Très bon conseil sur le modèle, travail propre. On voit la différence sur la facture d'électricité !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">C</div>
+            <div><strong>Christophe V.</strong><span>Pantin</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Débouchage de ma canalisation en urgence. Arrivé en 1h, problème réglé en 30 minutes. Tarif transparent, pas de surprise. Bravo et merci !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#ef4444,#f87171)">L</div>
+            <div><strong>Lucie M.</strong><span>Paris 11e</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Refonte complète de notre réseau d'eau dans la maison. Travail méticuleux, raccords cuivre impeccables. Ils ont remis tout en état après le chantier."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#06b6d4,#22d3ee)">N</div>
+            <div><strong>Nathalie B.</strong><span>Créteil</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Pose d'une pompe à chaleur air/eau. Équipe sérieuse, chantier très propre. On a divisé notre facture énergie par deux. Je recommande à 100% !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)">A</div>
+            <div><strong>Alexandre G.</strong><span>Noisy-le-Grand</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Douche à l'italienne posée avec un carrelage métro magnifique. Le rendu est top, exactement ce qu'on voulait. Merci à toute l'équipe JHP !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#22c55e,#4ade80)">F</div>
+            <div><strong>Fatima K.</strong><span>Vincennes</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nous contacter</span>
+        <h2 class="section-title">Besoin d'un<br /><span class="highlight">plombier</span> ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-intro">Décrivez votre besoin, on vous rappelle rapidement avec un devis gratuit et sans engagement.</p>
+
+          <!-- Gros bouton appel -->
+          <a href="tel:0631455203" class="contact-phone-cta">
+            <div class="cta-phone-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+            </div>
+            <div>
+              <span class="cta-phone-label">Appelez-nous directement</span>
+              <span class="cta-phone-num">06 31 45 52 03</span>
+            </div>
+          </a>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:contact@jhp-plombier.fr">contact@jhp-plombier.fr</a>
+            </div>
+            <div class="contact-detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Paris & toute l'Île-de-France</span>
+            </div>
+            <div class="contact-detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Lun–Sam 7h–20h · Urgences 24h/24</span>
+            </div>
+          </div>
+
+          <div class="contact-trust">
+            <div class="contact-trust-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Devis gratuit & sans engagement</span>
+            </div>
+            <div class="contact-trust-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Réponse en moins de 2h</span>
+            </div>
+            <div class="contact-trust-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Intervention rapide 7j/7</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <h3 class="form-title">Demande de devis gratuit</h3>
+          <p class="form-subtitle">Remplissez le formulaire, nous vous recontactons sous 2h.</p>
+          <div class="form-row">
+            <div class="form-group"><label>Prénom & Nom</label><input type="text" placeholder="Jean Dupont" required /></div>
+            <div class="form-group"><label>Téléphone</label><input type="tel" placeholder="06 00 00 00 00" required /></div>
+          </div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="jean@exemple.fr" /></div>
+          <div class="form-group">
+            <label>Type de prestation</label>
+            <select>
+              <option value="">Sélectionnez une prestation</option>
+              <option>Dépannage urgent</option><option>Salle de bain</option>
+              <option>Chauffage / Pompe à chaleur</option><option>Chauffe-eau</option>
+              <option>Débouchage</option><option>Réseau d'eau / tuyauterie</option><option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Décrivez votre besoin</label><textarea rows="4" placeholder="Décrivez votre problème ou votre projet..."></textarea></div>
+          <button type="submit" class="btn-primary btn-full">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Envoyer ma demande
+          </button>
+          <div class="form-success" id="formSuccess"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Message envoyé ! Nous vous rappelons rapidement.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Questions fréquentes</span>
+        <h2 class="section-title">Vous avez une <span class="highlight">question</span> ?</h2>
+        <p class="section-desc">Retrouvez les réponses aux questions les plus fréquentes de nos clients.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Intervenez-vous en urgence ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Oui, nous intervenons 7j/7, y compris le week-end et les jours fériés. Pour les urgences (fuite d'eau, dégât des eaux, canalisation bouchée), nous faisons notre maximum pour être sur place dans les plus brefs délais. Appelez le 06 31 45 52 03.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Proposez-vous un devis gratuit ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Absolument. Nous établissons un devis gratuit et sans engagement avant chaque intervention. Le devis détaille les travaux prévus, les matériaux utilisés et le prix final. Aucune mauvaise surprise.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Dans quelles zones intervenez-vous ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Nous intervenons à Paris et dans toute l'Île-de-France : Val-de-Marne (94), Seine-Saint-Denis (93), Hauts-de-Seine (92), Seine-et-Marne (77), Essonne (91), Val-d'Oise (95) et Yvelines (78).</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Vos travaux sont-ils garantis ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Oui, toutes nos interventions sont couvertes par une garantie. Nous utilisons des matériaux de qualité professionnelle et nos techniciens sont certifiés. En cas de problème après intervention, nous revenons gratuitement.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Quels moyens de paiement acceptez-vous ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Nous acceptons les paiements par carte bancaire, espèces, chèque et virement bancaire. Un reçu ou une facture vous est systématiquement remis après chaque intervention.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Combien de temps dure une intervention ?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Cela dépend de la nature des travaux. Un dépannage simple (fuite, débouchage) prend généralement entre 30 minutes et 2 heures. Une installation complète (salle de bain, chaudière) peut prendre plusieurs jours. Nous vous informons toujours du délai estimé avant de commencer.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="cta-photo-bg"></div>
+    <div class="cta-overlay"></div>
+    <div class="cta-inner">
+      <div class="cta-text"><h2>Besoin d'une intervention rapide ?</h2><p>Notre équipe est prête à intervenir. Appelez-nous maintenant !</p></div>
+      <a href="tel:0631455203" class="cta-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>06 31 45 52 03</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Footer desktop (4 colonnes) -->
+      <div class="footer-grid footer-desktop">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:14px">
+            <div class="logo-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" fill="#0ea5e9"/></svg></div>
+            <div class="logo-text"><span class="logo-brand">JHP</span><span class="logo-sub" style="color:#64748b">Plombier</span></div>
+          </div>
+          <p>Votre expert plomberie & chauffage en Île-de-France. Qualité, rapidité et honnêteté depuis plus de 10 ans.</p>
+          <a href="tel:0631455203" class="footer-phone">06 31 45 52 03</a>
+        </div>
+        <div class="footer-links"><h5>Services</h5><ul><li><a href="#services">Dépannage urgent</a></li><li><a href="#services">Installation sanitaire</a></li><li><a href="#services">Chauffage & chaudière</a></li><li><a href="#services">Chauffe-eau</a></li><li><a href="#services">Rénovation</a></li></ul></div>
+        <div class="footer-links"><h5>Navigation</h5><ul><li><a href="#accueil">Accueil</a></li><li><a href="#pourquoi">Pourquoi nous</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="footer-contact">
+          <h5>Contact</h5>
+          <p><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg><a href="tel:0631455203">06 31 45 52 03</a></p>
+          <p><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:contact@jhp-plombier.fr">contact@jhp-plombier.fr</a></p>
+          <p><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Île-de-France</p>
+          <p><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Lun–Sam : 7h – 20h</p>
+        </div>
+      </div>
+
+      <!-- Footer mobile (simple et propre) -->
+      <div class="footer-mobile">
+        <div class="footer-mobile-brand">
+          <div class="logo">
+            <div class="logo-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" fill="#0ea5e9"/></svg></div>
+            <div class="logo-text"><span class="logo-brand" style="color:white">JHP</span><span class="logo-sub">Plombier</span></div>
+          </div>
+          <p>Expert plomberie & chauffage<br/>Paris & Île-de-France</p>
+        </div>
+        <div class="footer-mobile-links">
+          <a href="#services">Services</a>
+          <a href="#pourquoi">Pourquoi nous</a>
+          <a href="#realisations">Réalisations</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-mobile-contact">
+          <a href="tel:0631455203" class="footer-mobile-phone">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+            06 31 45 52 03
+          </a>
+          <a href="mailto:contact@jhp-plombier.fr" class="footer-mobile-email">contact@jhp-plombier.fr</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom"><p>© 2025 JHP Plombier — Tous droits réservés</p><p>Artisan RGE</p></div>
+    </div>
+  </footer>
+
+  <!-- Bouton flottant desktop -->
+  <a href="tel:0631455203" class="floating-cta floating-desktop" aria-label="Appeler JHP Plombier">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+    <span class="floating-pulse"></span>
+  </a>
+
+  <!-- Barre d'appel fixe mobile -->
+  <a href="tel:0631455203" class="mobile-call-bar">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+    Appeler — 06 31 45 52 03
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
